@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27c3b76c6807aed4a996b98b1e93489e, type: 3}
+  m_Name: CafeDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::RainyCafe.Data.CafeDatabase
+  ingredients:
+  - {fileID: 11400000, guid: 797439ce56d5dd84598e7d5520854076, type: 2}
+  - {fileID: 11400000, guid: 6ae1147674f51f047990c1c699de45d3, type: 2}
+  - {fileID: 11400000, guid: 3e03bec4160247b4587ff98ac6424073, type: 2}
+  - {fileID: 11400000, guid: f1701a557708e0b499d2347e67abfd0b, type: 2}
+  - {fileID: 11400000, guid: c52d96abf7818d048a66d37f1c8af42f, type: 2}
+  - {fileID: 11400000, guid: d4057a26c7a7e774f9f8cd0d74662f48, type: 2}
+  - {fileID: 11400000, guid: d1ec66aaa06a14a4a8db2ef784b9c875, type: 2}
+  - {fileID: 11400000, guid: 0595b995288ea184daf3d5e7e4fbb1e6, type: 2}
+  recipes:
+  - {fileID: 11400000, guid: 68e966b41e610fc408958e54fc8c3f5a, type: 2}
+  - {fileID: 11400000, guid: 5ed1034e18768604f888733d5ae59a85, type: 2}
+  - {fileID: 11400000, guid: 6d6c9799562dcfc48849fd8a21686030, type: 2}
+  - {fileID: 11400000, guid: 3b3b31aeaff6f8b43b27866e3b7ac8c6, type: 2}
+  - {fileID: 11400000, guid: 9aa400bc9a2c05642af83dc9514f60b9, type: 2}
+  - {fileID: 11400000, guid: 54ea3d8375bd93e4ca18d5bfb175dc97, type: 2}
+  - {fileID: 11400000, guid: 4e90d5f9dc2c1574d9781931bf9e2b57, type: 2}
+  - {fileID: 11400000, guid: a41bf042d68c52c499f932be68055ebb, type: 2}
+  customers:
+  - {fileID: 11400000, guid: 8d0c6dd7d0f6af44fa0516ae79979ddc, type: 2}
+  - {fileID: 11400000, guid: e7bc364e3b8f88a478969bc276c43b99, type: 2}
+  - {fileID: 11400000, guid: ce25bf083b0920f4fa5e7491a2e8f621, type: 2}
+  - {fileID: 11400000, guid: a43d6df131b7b324d983388bb4e56525, type: 2}
+  - {fileID: 11400000, guid: d8a7a17bdf2fc254b85fdfcbe5bd97bb, type: 2}
+  decorations:
+  - {fileID: 11400000, guid: 5451cec4fb5757c4f8f87b4cd0c4eb6d, type: 2}
+  - {fileID: 11400000, guid: 62c3990c4fbd80b4b8ac4aa781240ff0, type: 2}
+  - {fileID: 11400000, guid: c326d8939a7c8794e9d9f3ae23425dfc, type: 2}
+  - {fileID: 11400000, guid: 4234297ad0cd9884baad48e80ad4c9b0, type: 2}
+  - {fileID: 11400000, guid: 24065a61db4b30b4bb5877bc34cc2251, type: 2}
+  - {fileID: 11400000, guid: 783e7bb2e5383ba4984e50ae41c446f4, type: 2}

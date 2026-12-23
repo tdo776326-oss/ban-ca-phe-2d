@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6471394aa1b4fa49beba6f7189708ec, type: 3}
+  m_Name: Recipe_iced_matcha
+  m_EditorClassIdentifier: Assembly-CSharp::RainyCafe.Data.RecipeData
+  id: iced_matcha
+  displayName: "Matcha S\u1EEFa \u0110\xE1"
+  description: "Ly matcha xanh m\xE1t h\xF2a c\xF9ng s\u1EEFa t\u01B0\u01A1i v\xE0 \u0111\xE1 vi\xEAn."
+  hintText: "B\u1ED9t Matcha + S\u1EEFa T\u01B0\u01A1i + \u0110\xE1 Vi\xEAn"
+  requiredIngredients:
+  - {fileID: 11400000, guid: 6ae1147674f51f047990c1c699de45d3, type: 2}
+  - {fileID: 11400000, guid: f1701a557708e0b499d2347e67abfd0b, type: 2}
+  - {fileID: 11400000, guid: 0595b995288ea184daf3d5e7e4fbb1e6, type: 2}
+  drinkColor: {r: 0.58, g: 0.83, b: 0.56, a: 1}
+  isIced: 1
+  basePrice: 38
+  icon: {fileID: 0}

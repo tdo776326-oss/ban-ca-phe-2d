@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6471394aa1b4fa49beba6f7189708ec, type: 3}
+  m_Name: Recipe_honey_latte
+  m_EditorClassIdentifier: Assembly-CSharp::RainyCafe.Data.RecipeData
+  id: honey_latte
+  displayName: "Latte M\u1EADt Ong"
+  description: "Espresso \u1EA5m \xE1p h\xF2a quy\u1EC7n s\u1EEFa t\u01B0\u01A1i v\xE0 m\u1EADt ong v\xE0ng \xF3ng."
+  hintText: "Espresso + S\u1EEFa T\u01B0\u01A1i + M\u1EADt Ong"
+  requiredIngredients:
+  - {fileID: 11400000, guid: 3e03bec4160247b4587ff98ac6424073, type: 2}
+  - {fileID: 11400000, guid: f1701a557708e0b499d2347e67abfd0b, type: 2}
+  - {fileID: 11400000, guid: d4057a26c7a7e774f9f8cd0d74662f48, type: 2}
+  drinkColor: {r: 0.72, g: 0.5, b: 0.3, a: 1}
+  isIced: 0
+  basePrice: 40
+  icon: {fileID: 0}

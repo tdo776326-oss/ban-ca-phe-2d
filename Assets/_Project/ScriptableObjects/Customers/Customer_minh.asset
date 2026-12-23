@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4ff581bb3546eb4a8297ba67fece5d0, type: 3}
+  m_Name: Customer_minh
+  m_EditorClassIdentifier: Assembly-CSharp::RainyCafe.Data.CustomerData
+  id: minh
+  customerName: Minh
+  roleTitle: "L\u1EADp tr\xECnh vi\xEAn l\xE0m vi\u1EC7c khuya"
+  accentColor: {r: 0.48, g: 0.72, b: 0.94, a: 1}
+  portrait: {fileID: 21300000, guid: 7c8be3c8fd68c3d449d37473377c4826, type: 3}
+  visits:
+  - orderedRecipe: {fileID: 11400000, guid: 3b3b31aeaff6f8b43b27866e3b7ac8c6, type: 2}
+    orderSummaryHint: "Espresso + S\u1EEFa T\u01B0\u01A1i + \u0110\xE1 Vi\xEAn"
+    introLines:
+    - "Ch\xE0o b\u1EA1n, ngo\xE0i kia m\u01B0a r\xE0o b\u1EA5t ch\u1EE3t l\xE0m m\xECnh \u01B0\u1EDBt h\u1EBFt c\u1EA3 \u1ED1ng qu\u1EA7n."
+    - "H\xF4m nay ch\u1EA1y deadline h\u01A1i c\u0103ng, nh\u01B0ng b\u01B0\u1EDBc v\xE0o qu\xE1n nghe ti\u1EBFng m\u01B0a r\u01A1i nh\u1EB9 th\u1EA5y d\u1EC5 th\u1EDF h\u1EB3n."
+    - "Cho m\xECnh m\u1ED9t ly C\xE0 Ph\xEA S\u1EEFa \u0110\xE1 t\u1EC9nh t\xE1o nh\u1EB9 nh\xE0ng nh\xE9!"
+    perfectReactionLines:
+    - "\u0110\xFAng v\u1ECB C\xE0 Ph\xEA S\u1EEFa \u0110\xE1 m\xECnh th\xEDch lu\xF4n! Kh\xF4ng qu\xE1 g\u1EAFt m\xE0 v\u1EABn \u0111\u1EE7 t\u1EC9nh t\xE1o."
+    - "C\u1EA3m \u01A1n b\u1EA1n nh\xE9, ng\u1ED3i nghe nh\u1EA1c lo-fi \u1EDF g\xF3c qu\xE1n th\u1EBF n\xE0y th\u1EADt b\xECnh y\xEAn."
+    gentleMissLines:
+    - "\u1ED2, h\u01B0\u01A1ng v\u1ECB n\xE0y h\u01A1i l\u1EA1 so v\u1EDBi C\xE0 Ph\xEA S\u1EEFa \u0110\xE1 m\xECnh hay u\u1ED1ng, nh\u01B0ng v\u1EABn d\u1EC5 ch\u1ECBu l\u1EAFm. C\u1EA3m \u01A1n b\u1EA1n!"
+    baseTip: 12
+  - orderedRecipe: {fileID: 11400000, guid: a41bf042d68c52c499f932be68055ebb, type: 2}
+    orderSummaryHint: "Espresso + S\u1EEFa T\u01B0\u01A1i + Tr\xE2n Ch\xE2u"
+    introLines:
+    - "T\u1ED1i nay l\u1EA1i gh\xE9 qu\xE1n quen. D\u1EF1 \xE1n v\u1EEBa ho\xE0n th\xE0nh b\u1EA3n th\u1EED nghi\u1EC7m \u0111\u1EA7u ti\xEAn r\u1ED3i!"
+    - "M\xECnh mu\u1ED1n t\u1EF1 th\u01B0\u1EDFng m\u1ED9t ly C\xE0 Ph\xEA S\u1EEFa Tr\xE2n Ch\xE2u \u0111\u1EC3 nh\xE2m nhi ch\u1EADm r\xE3i."
+    perfectReactionLines:
+    - "Tr\xE2n ch\xE2u d\u1EBBo m\u1EC1m quy\u1EC7n v\u1EDBi c\xE0 ph\xEA s\u1EEFa th\u01A1m n\u1EE9c. C\u1EA3m gi\xE1c nh\u01B0 m\u1ECDi m\u1EC7t m\u1ECFi tan bi\u1EBFn h\u1EBFt!"
+    gentleMissLines:
+    - "Tuy ch\u01B0a \u0111\xFAng m\xF3n C\xE0 Ph\xEA S\u1EEFa Tr\xE2n Ch\xE2u l\u1EAFm nh\u01B0ng u\u1ED1ng v\u1EABn r\u1EA5t \u1ED5n. C\u1EA3m \u01A1n b\u1EA1n \u0111\xE3 pha gi\xFAp m\xECnh!"
+    baseTip: 15

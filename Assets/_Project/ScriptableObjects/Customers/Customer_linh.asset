@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4ff581bb3546eb4a8297ba67fece5d0, type: 3}
+  m_Name: Customer_linh
+  m_EditorClassIdentifier: Assembly-CSharp::RainyCafe.Data.CustomerData
+  id: linh
+  customerName: Linh
+  roleTitle: "H\u1ECDa s\u0129 v\u1EBD minh h\u1ECDa s\xE1ch"
+  accentColor: {r: 0.94, g: 0.62, b: 0.56, a: 1}
+  portrait: {fileID: 21300000, guid: 7111c555400d3a541ac07f9b39ea59a0, type: 3}
+  visits:
+  - orderedRecipe: {fileID: 11400000, guid: 68e966b41e610fc408958e54fc8c3f5a, type: 2}
+    orderSummaryHint: "Tr\xE0 \u0110en + S\u1EEFa T\u01B0\u01A1i + Tr\xE2n Ch\xE2u"
+    introLines:
+    - "Ti\u1EBFng chu\xF4ng c\u1EEDa qu\xE1n b\u1EA1n nghe d\u1EC5 th\u01B0\u01A1ng th\u1EADt \u0111\u1EA5y."
+    - "M\xECnh v\u1EEBa ho\xE0n th\xE0nh m\u1EA5y trang ph\xE1c th\u1EA3o cho cu\u1ED1n truy\u1EC7n thi\u1EBFu nhi v\u1EC1 \u0111\xEAm m\u01B0a."
+    - "Pha gi\xFAp m\xECnh m\u1ED9t ly Tr\xE0 S\u1EEFa Tr\xE2n Ch\xE2u ng\u1ECDt ng\xE0o \u0111\u1EC3 l\u1EA5y c\u1EA3m h\u1EE9ng nh\xE9!"
+    perfectReactionLines:
+    - "\xD4i ngon qu\xE1! M\xE0u tr\xE0 s\u1EEFa \u1EA5m \xE1p y nh\u01B0 b\u1EA3ng m\xE0u m\xECnh \u0111ang v\u1EBD v\u1EADy."
+    - "Ch\u1EAFc ch\u1EAFn t\u1ED1i nay m\xECnh s\u1EBD v\u1EBD xong trang b\xECa lu\xF4n."
+    gentleMissLines:
+    - "H\u01B0\u01A1ng v\u1ECB n\xE0y h\u01A1i kh\xE1c Tr\xE0 S\u1EEFa Tr\xE2n Ch\xE2u m\u1ED9t ch\xFAt, nh\u01B0ng \u1EA5m \xE1p l\u1EAFm. C\u1EA3m \u01A1n b\u1EA1n nha!"
+    baseTip: 13
+  - orderedRecipe: {fileID: 11400000, guid: 5ed1034e18768604f888733d5ae59a85, type: 2}
+    orderSummaryHint: "B\u1ED9t Matcha + S\u1EEFa T\u01B0\u01A1i + M\u1EADt Ong"
+    introLines:
+    - "M\u01B0a \u0111\xEAm nay r\u01A1i \u0111\u1EC1u qu\xE1, nh\xECn qua c\u1EEDa k\xEDnh qu\xE1n m\xE0 ng\u1EE1 nh\u01B0 b\u1EE9c tranh m\xE0u n\u01B0\u1EDBc."
+    - "B\u1EA1n cho m\xECnh m\u1ED9t ly Matcha Latte \u1EA4m c\xF3 ch\xFAt m\u1EADt ong nh\xE9!"
+    perfectReactionLines:
+    - "M\xF9i matcha th\u01A1m d\u1ECBu quy\u1EC7n m\u1EADt ong, u\u1ED1ng m\u1ED9t ng\u1EE5m m\xE0 \u1EA5m c\u1EA3 hai b\xE0n tay!"
+    gentleMissLines:
+    - "Tuy kh\xF4ng h\u1EB3n l\xE0 Matcha Latte \u1EA4m m\xECnh ngh\u0129, nh\u01B0ng ng\u1ED3i \u0111\xE2y th\u01B0\u1EDFng th\u1EE9c v\u1EABn r\u1EA5t th\xEDch."
+    baseTip: 14

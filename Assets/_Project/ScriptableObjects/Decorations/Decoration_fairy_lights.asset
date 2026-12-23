@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c69ca42faa2049e4fa818e0267eca9d4, type: 3}
+  m_Name: Decoration_fairy_lights
+  m_EditorClassIdentifier: Assembly-CSharp::RainyCafe.Data.DecorationData
+  id: fairy_lights
+  displayName: "D\xE2y \u0110\xE8n V\xE0ng \u1EA4m"
+  description: "Treo ngang tr\u1EA7n qu\xE1n t\u1EA1o \xE1nh s\xE1ng v\xE0ng lung linh."
+  price: 45
+  tipBonusPerDrink: 3
+  slotKey: fairy_lights
+  sprite: {fileID: 21300000, guid: 6d2e9d66ad4b5ce48960773b51add14f, type: 3}
